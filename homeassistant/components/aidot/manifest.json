@@ -14,5 +14,5 @@
   "integration_type": "hub",
   "iot_class": "local_polling",
   "quality_scale": "bronze",
-  "requirements": ["python-aidot==0.3.59"]
+  "requirements": ["python-aidot==0.3.60"]
 }
